@@ -59,7 +59,7 @@ https://user-images.githubusercontent.com/68859813/203863733-6549cc5d-b61b-422e-
 <table>
   <tr>
     <td align="center"><a href="https://www.linkedin.com/in/bruna-pereira-228272147" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143962146-768bf845-1ba4-48b8-bc1a-febf9809070c.png" alt="Bruna Pereira das Neves"></a></td>
-    <td align="center"><a href="https://www.linkedin.com/in/clistenes-bento-28430911b" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143960838-cdea45a4-ec09-4e60-8852-b3f1a75d9540.png" alt="Cístenes Grizafis Bento"></a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/cl%C3%ADstenes-grizafis-bento-28430911b/" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143960838-cdea45a4-ec09-4e60-8852-b3f1a75d9540.png" alt="Cístenes Grizafis Bento"></a></td>
         <td align="center"><img src="https://user-images.githubusercontent.com/68859813/143962204-9c5a389e-4b02-4b93-9bf3-97faaeb1b550.png" alt="Diego Murilo Sousa da Luz"></td>
         <td align="center"><a href="https://www.linkedin.com/in/leonardopestilosantos/" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143962189-6b4010ae-0352-4c83-83d6-30bd09c8f8c8.png" alt="Leonardo Pestilo dos Santos"></td>
         <td align="center"><a href="https://www.linkedin.com/in/luiz-henrique-784b79b3" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143962162-d2e80e1c-da14-419b-af98-34b4ba4ec49e.png" alt="Luiz Henrique Pereira Isbaes"></a></td>
